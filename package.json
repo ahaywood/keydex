@@ -29,13 +29,13 @@
     "motion": "^12.29.0",
     "react": "^19.1.1",
     "react-dom": "^19.1.1",
-    "react-router": "^7.10.0",
+    "react-router": "^7.18.7",
     "recharts": "^3.7.0",
     "tailwind-merge": "^3.4.0"
   },
   "devDependencies": {
     "@cloudflare/vite-plugin": "^1.13.5",
-    "@react-router/dev": "^7.10.0",
+    "@react-router/dev": "^7.18.7",
     "@tailwindcss/vite": "^4.1.13",
     "@types/node": "^22.19.7",
     "@types/react": "^19.1.13",
